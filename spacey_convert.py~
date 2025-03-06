@@ -1,0 +1,54 @@
+import json
+import spacy
+from spacy.tokens import DocBin
+
+# Load JSON file
+with open("descriptions.json", "r", encoding="utf-8") as file:
+    data = json.load(file)
+
+# Sample entity labels
+TRAINING_DATA = []
+
+for item in data:
+    text = item["description"]
+    
+    annotations = {
+        "entities": [
+            (10, 25, "EVENT"),  # Example: "Music Festival"
+            (30, 40, "DATE"),   # Example: "March 10th"
+            (50, 65, "LOCATION")  # Example: "Los Angeles"
+        ]
+    }
+    
+    TRAINING_DATA.append((text, annotations))
+
+# Save in spaCy's binary format
+nlp = spacy.blank("sv")  # Create a blank English model
+db = DocBin()
+
+for text, annotations in TRAINING_DATA:
+    doc = nlp.make_doc(text)
+    ents = []
+    for start, end, label in annotations["entities"]:
+        span = doc.char_span(start, end, label=label)
+        if span is not None:
+            ents.append(span)
+    doc.ents = ents
+    db.add(doc)
+
+db.to_disk("training_data.spacy")
+print("Training data saved in spaCy format.")
+import json
+import spacy
+from spacy.tokens import DocBin
+
+with open("descriptions.json", "r", eonciding"utf-8") as file:
+    data = json.load(file)
+
+TRAINING_DATA = []
+
+for item in data:
+    text = item["description"]
+
+    annotations = {
+        "enteties":
