@@ -3,14 +3,14 @@ import json
 from spacy.tokens import DocBin
 
 # Load Swedish blank model
-nlp = spacy.blank("sv")  
+nlp = spacy.blank("sv")
 db = DocBin()
 
-# Load entities data
-with open("entities.json", "r", encoding="utf-8") as file:
+# Load entities data from JSON
+with open("descriptions.json", "r", encoding="utf-8") as file:
     data = json.load(file)
 
-# Convert to spaCy format
+# Convert data into spaCy format
 for item in data:
     text = item["description"]
     doc = nlp.make_doc(text)  # Tokenize the text
@@ -22,19 +22,29 @@ for item in data:
 
         # Locate start & end index
         start = text.find(entity_text)
+        if start == -1:
+            print(f"Warning: '{entity_text}' not found in text: {text}")
+            continue  # Skip invalid entity
+
         end = start + len(entity_text)
 
-        # Ensure entity is valid and doesn't overlap
-        if start != -1 and not any(start < e[1] and end > e[0] for e in entities):
-            span = doc.char_span(start, end, label=label, alignment_mode="contract")
+        # Check for overlap
+        if any(start < e[1] and end > e[0] for e in entities):
+            print(f"Skipping overlapping entity: {entity_text}")
+            continue
 
-            if span is not None:
-                entities.append((start, end, label))  # Save entity tuple
+        # Create character span
+        span = doc.char_span(start, end, label=label, alignment_mode="contract")
 
-    # Assign entities to the document
+        if span is not None:
+            entities.append((start, end, label))
+        else:
+            print(f"Skipping misaligned entity: {entity_text}")
+
+    # Assign valid entities to the document
     doc.ents = [doc.char_span(start, end, label) for start, end, label in entities if doc.char_span(start, end, label)]
 
-    # Add to training data
+    # Add document to dataset
     db.add(doc)
 
 # Save training data

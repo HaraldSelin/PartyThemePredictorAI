@@ -1,0 +1,1294 @@
+{
+  "lang":"sv",
+  "name":"pipeline",
+  "version":"0.0.0",
+  "spacy_version":">=3.8.4,<3.9.0",
+  "description":"",
+  "author":"",
+  "email":"",
+  "url":"",
+  "license":"",
+  "spacy_git_version":"85cc763",
+  "vectors":{
+    "width":0,
+    "vectors":0,
+    "keys":0,
+    "name":null,
+    "mode":"default"
+  },
+  "labels":{
+    "tok2vec":[
+
+    ],
+    "textcat_multilabel":[
+      "Frat Party",
+      "Not Frat Party",
+      "collegedr\u00f6m",
+      "10-\u00e5rsjubileum",
+      "Cheerleader",
+      "Collegefest",
+      "College",
+      "Spring Break",
+      "Sorority Party",
+      "Tailgate Party",
+      "Beer Pong Championship",
+      "White Lies Party",
+      "Toga Party",
+      "Harry Potter",
+      "Ghostbusters",
+      "Disney",
+      "Marvel",
+      "Game of Thrones",
+      "James Bond",
+      "Pirates of the Caribbean",
+      "Sagan om ringen",
+      "Star Wars",
+      "High School Musical",
+      "Grease",
+      "Abba",
+      "La Casa de Papel",
+      "Back to the Future",
+      "The Wild West",
+      "Top Gun",
+      "Jurassic Park",
+      "The Matrix",
+      "Barbie",
+      "Oppenheimer",
+      "Stranger Things",
+      "Breaking Bad",
+      "The Office",
+      "Friends",
+      "Squid Game",
+      "Shrek",
+      "Minions",
+      "Scream",
+      "The Great Gatsby",
+      "Peaky Blinders",
+      "Superheroes vs. Villains",
+      "The Simpsons",
+      "Rick and Morty",
+      "Magi",
+      "Rymden",
+      "Steampunk",
+      "Cyberpunk",
+      "Aliens & UFOs",
+      "Underworld Creatures",
+      "Time Travel",
+      "Dungeons & Dragons",
+      "Vampires vs. Werewolves",
+      "Futuristic",
+      "Post-Apocalyptic",
+      "Zombies",
+      "Superpowers",
+      "80s Neon Party",
+      "90s Throwback",
+      "2000s Y2K",
+      "70s Disco",
+      "60s Hippie",
+      "Roaring 20s",
+      "50s Diner",
+      "Vintage Hollywood",
+      "Rock n\u2019 Roll",
+      "Old School Hip-Hop",
+      "Grunge 90s",
+      "MTV Era",
+      "Mardi Gras",
+      "Oktoberfest",
+      "Day of the Dead",
+      "Holi Color Festival",
+      "Brazilian Carnival",
+      "Irish Pub Night",
+      "Havana Nights",
+      "Arabian Nights",
+      "Parisian Chic",
+      "Greek Gods & Goddesses",
+      "Tokyo Neon",
+      "Nordic Vikings",
+      "African Safari",
+      "New York Street Party",
+      "Italian Mafia",
+      "Mexican Fiesta",
+      "Bollywood",
+      "Casino Night",
+      "Murder Mystery",
+      "Masquerade Ball",
+      "Under the Sea",
+      "Glow in the Dark",
+      "Pyjama Party",
+      "Beach Party",
+      "Pool Party",
+      "Bubble Party",
+      "Karaoke Night",
+      "Festival Vibes",
+      "Haunted Mansion",
+      "Cops and Robbers",
+      "Black & White",
+      "ABC Party (Anything But Clothes)",
+      "Ugly Sweater Party",
+      "Opposites Attract",
+      "Pajamas & Pancakes",
+      "Gender Swap",
+      "Glowstick Rave",
+      "Neon Jungle",
+      "Vinter",
+      "Element",
+      "Havet \u00e4r djupt",
+      "Into the Desert",
+      "Welcome to the Jungle",
+      "Fire & Ice",
+      "Sunset Glow",
+      "Under the Stars",
+      "Beneath the Moon",
+      "Rainforest Adventure",
+      "Arctic Chill",
+      "Volcanic Heat",
+      "Deep Space",
+      "Frozen Wonderland",
+      "Toy Story",
+      "Scooby-Doo",
+      "Hitta Nemo",
+      "Lego",
+      "Mario",
+      "Smurfar",
+      "Comics",
+      "Willy Wonka & the Chocolate Factory",
+      "Pokemon",
+      "Avatar",
+      "Doctor Who",
+      "Sherlock Holmes",
+      "Narnia",
+      "Hunger Games",
+      "Twilight",
+      "Percy Jackson",
+      "Bilar",
+      "Route 66",
+      "Orientexpressen",
+      "Fast & Furious",
+      "Jet Set Glam",
+      "The Love Boat",
+      "Space Voyage",
+      "Magic Carpet Ride",
+      "Hot Air Balloon",
+      "Backpacking Adventure",
+      "Around the World in 80 Days",
+      "Golden Hits",
+      "Rock Festival",
+      "EDM Rave",
+      "Coachella Vibes",
+      "Woodstock",
+      "Reggae Night",
+      "Country Hoedown",
+      "K-Pop Sensation",
+      "MTV Unplugged",
+      "Metal Mayhem",
+      "Pop Divas",
+      "Rap Battle",
+      "Battle of the Bands",
+      "Breaking the Law",
+      "Mafia Night",
+      "Spy Mission",
+      "Bank Heist",
+      "Prison Break",
+      "Cops vs. Robbers",
+      "Sherlock Mystery Night",
+      "Gatsby\u2019s Secret Society",
+      "007 Secret Agents",
+      "Halloween Horror",
+      "Christmas Wonderland",
+      "Valentine\u2019s Masquerade",
+      "Easter Eggstravaganza",
+      "New Year\u2019s Eve",
+      "Fourth of July",
+      "St. Patrick\u2019s Day",
+      "Thanksgiving Harvest",
+      "Chinese New Year",
+      "Summer Solstice",
+      "Winter Wonderland",
+      "Too Hot to Handle",
+      "Anything But a Cup",
+      "Anything But Clothes",
+      "Cartoon Characters",
+      "Meme Party",
+      "Reality TV Show",
+      "Video Game Icons",
+      "Ugly Hat Party",
+      "Emoji Party",
+      "Speed Dating Party",
+      "Throwback Yearbook",
+      "Olympics Night",
+      "Survival Island",
+      "Extreme Sports",
+      "Pirate Adventure",
+      "Gladiators",
+      "Roller Disco",
+      "Hunger Games Arena",
+      "Mission Impossible",
+      "Circus & Carnival",
+      "Battle Royale",
+      "Zombie Apocalypse",
+      "Snowboard vs. Surfboard",
+      "Safari Expedition"
+    ]
+  },
+  "pipeline":[
+    "tok2vec",
+    "textcat_multilabel"
+  ],
+  "components":[
+    "tok2vec",
+    "textcat_multilabel"
+  ],
+  "disabled":[
+
+  ],
+  "performance":{
+    "cats_score":0.0117228248,
+    "cats_score_desc":"macro AUC",
+    "cats_micro_p":0.0002253267,
+    "cats_micro_r":0.2,
+    "cats_micro_f":0.0004501463,
+    "cats_macro_p":0.0001932367,
+    "cats_macro_r":0.0024154589,
+    "cats_macro_f":0.0003578458,
+    "cats_macro_auc":0.0117228248,
+    "cats_f_per_type":{
+      "Frat Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Not Frat Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "collegedr\u00f6m":{
+        "p":0.04,
+        "r":0.5,
+        "f":0.0740740741
+      },
+      "10-\u00e5rsjubileum":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Cheerleader":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Collegefest":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "College":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Spring Break":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Sorority Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Tailgate Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Beer Pong Championship":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "White Lies Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Toga Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Harry Potter":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Ghostbusters":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Disney":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Marvel":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Game of Thrones":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "James Bond":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Pirates of the Caribbean":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Sagan om ringen":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Star Wars":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "High School Musical":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Grease":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Abba":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "La Casa de Papel":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Back to the Future":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "The Wild West":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Top Gun":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Jurassic Park":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "The Matrix":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Barbie":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Oppenheimer":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Stranger Things":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Breaking Bad":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "The Office":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Friends":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Squid Game":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Shrek":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Minions":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Scream":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "The Great Gatsby":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Peaky Blinders":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Superheroes vs. Villains":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "The Simpsons":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Rick and Morty":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Magi":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Rymden":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Steampunk":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Cyberpunk":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Aliens & UFOs":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Underworld Creatures":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Time Travel":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Dungeons & Dragons":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Vampires vs. Werewolves":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Futuristic":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Post-Apocalyptic":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Zombies":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Superpowers":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "80s Neon Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "90s Throwback":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "2000s Y2K":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "70s Disco":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "60s Hippie":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Roaring 20s":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "50s Diner":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Vintage Hollywood":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Rock n\u2019 Roll":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Old School Hip-Hop":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Grunge 90s":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "MTV Era":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Mardi Gras":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Oktoberfest":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Day of the Dead":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Holi Color Festival":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Brazilian Carnival":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Irish Pub Night":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Havana Nights":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Arabian Nights":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Parisian Chic":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Greek Gods & Goddesses":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Tokyo Neon":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Nordic Vikings":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "African Safari":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "New York Street Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Italian Mafia":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Mexican Fiesta":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Bollywood":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Casino Night":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Murder Mystery":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Masquerade Ball":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Under the Sea":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Glow in the Dark":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Pyjama Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Beach Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Pool Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Bubble Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Karaoke Night":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Festival Vibes":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Haunted Mansion":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Cops and Robbers":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Black & White":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "ABC Party (Anything But Clothes)":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Ugly Sweater Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Opposites Attract":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Pajamas & Pancakes":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Gender Swap":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Glowstick Rave":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Neon Jungle":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Vinter":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Element":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Havet \u00e4r djupt":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Into the Desert":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Welcome to the Jungle":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Fire & Ice":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Sunset Glow":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Under the Stars":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Beneath the Moon":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Rainforest Adventure":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Arctic Chill":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Volcanic Heat":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Deep Space":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Frozen Wonderland":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Toy Story":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Scooby-Doo":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Hitta Nemo":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Lego":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Mario":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Smurfar":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Comics":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Willy Wonka & the Chocolate Factory":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Pokemon":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Avatar":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Doctor Who":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Sherlock Holmes":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Narnia":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Hunger Games":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Twilight":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Percy Jackson":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Bilar":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Route 66":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Orientexpressen":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Fast & Furious":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Jet Set Glam":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "The Love Boat":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Space Voyage":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Magic Carpet Ride":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Hot Air Balloon":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Backpacking Adventure":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Around the World in 80 Days":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Golden Hits":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Rock Festival":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "EDM Rave":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Coachella Vibes":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Woodstock":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Reggae Night":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Country Hoedown":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "K-Pop Sensation":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "MTV Unplugged":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Metal Mayhem":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Pop Divas":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Rap Battle":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Battle of the Bands":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Breaking the Law":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Mafia Night":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Spy Mission":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Bank Heist":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Prison Break":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Cops vs. Robbers":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Sherlock Mystery Night":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Gatsby\u2019s Secret Society":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "007 Secret Agents":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Halloween Horror":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Christmas Wonderland":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Valentine\u2019s Masquerade":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Easter Eggstravaganza":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "New Year\u2019s Eve":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Fourth of July":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "St. Patrick\u2019s Day":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Thanksgiving Harvest":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Chinese New Year":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Summer Solstice":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Winter Wonderland":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Too Hot to Handle":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Anything But a Cup":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Anything But Clothes":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Cartoon Characters":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Meme Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Reality TV Show":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Video Game Icons":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Ugly Hat Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Emoji Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Speed Dating Party":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Throwback Yearbook":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Olympics Night":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Survival Island":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Extreme Sports":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Pirate Adventure":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Gladiators":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Roller Disco":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Hunger Games Arena":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Mission Impossible":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Circus & Carnival":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Battle Royale":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Zombie Apocalypse":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Snowboard vs. Surfboard":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      },
+      "Safari Expedition":{
+        "p":0.0,
+        "r":0.0,
+        "f":0.0
+      }
+    },
+    "tok2vec_loss":5.9767026901,
+    "textcat_multilabel_loss":0.3339037597
+  }
+}
