@@ -242,15 +242,15 @@
 
   ],
   "performance":{
-    "cats_score":0.0117228248,
+    "cats_score":0.095214501,
     "cats_score_desc":"macro AUC",
-    "cats_micro_p":0.0002253267,
-    "cats_micro_r":0.2,
-    "cats_micro_f":0.0004501463,
-    "cats_macro_p":0.0001932367,
-    "cats_macro_r":0.0024154589,
-    "cats_macro_f":0.0003578458,
-    "cats_macro_auc":0.0117228248,
+    "cats_micro_p":0.1111111111,
+    "cats_micro_r":0.0357142857,
+    "cats_micro_f":0.0540540541,
+    "cats_macro_p":0.0048309179,
+    "cats_macro_r":0.0048309179,
+    "cats_macro_f":0.0048309179,
+    "cats_macro_auc":0.095214501,
     "cats_f_per_type":{
       "Frat Party":{
         "p":0.0,
@@ -263,9 +263,9 @@
         "f":0.0
       },
       "collegedr\u00f6m":{
-        "p":0.04,
-        "r":0.5,
-        "f":0.0740740741
+        "p":1.0,
+        "r":1.0,
+        "f":1.0
       },
       "10-\u00e5rsjubileum":{
         "p":0.0,
@@ -1288,7 +1288,7 @@
         "f":0.0
       }
     },
-    "tok2vec_loss":5.9767026901,
-    "textcat_multilabel_loss":0.3339037597
+    "tok2vec_loss":0.5786917207,
+    "textcat_multilabel_loss":0.2303413402
   }
 }

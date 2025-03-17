@@ -3,7 +3,7 @@ import json
 from spacy.tokens import DocBin
 
 # Load Swedish blank model
-nlp = spacy.blank("sv")  # Medium Swedish model
+nlp = spacy.blank("sv")  # Blank Swedish model
 
 # Add TextCategorizer to the pipeline
 if "textcat" not in nlp.pipe_names:
@@ -82,21 +82,33 @@ themes = [
 for theme in themes:
     textcat.add_label(theme)
 
-# Load and prepare training data
-db = DocBin()
-
+# Load and prepare data
 with open("descriptions.json", "r", encoding="utf-8") as file:
     data = json.load(file)
 
-for item in data:
+# Split data into training and validation (80/20 split)
+train_data = data[:int(0.8 * len(data))]
+dev_data = data[int(0.8 * len(data)):]
+
+# Convert the training data to .spacy format
+train_db = DocBin()
+for item in train_data:
     text = item["description"]
-    theme = item["theme"]  # Example: "Environment"
-
+    theme = item["theme"]
     doc = nlp.make_doc(text)
-    doc.cats = {t: 1.0 if t == theme else 0.0 for t in themes}  # One-hot encoding
+    doc.cats = {t: 1.0 if t in theme else 0.0 for t in themes}
+    train_db.add(doc)
 
-    db.add(doc)
+# Convert the validation data to .spacy format
+dev_db = DocBin()
+for item in dev_data:
+    text = item["description"]
+    theme = item["theme"]
+    doc = nlp.make_doc(text)
+    doc.cats = {t: 1.0 if t == theme else 0.0 for t in themes}
+    dev_db.add(doc)
 
-# Save training data
-db.to_disk("theme_train_data.spacy")
-print("Theme classification data saved successfully!")
+# Save the data in .spacy format
+train_db.to_disk("train_data.spacy")
+dev_db.to_disk("dev_data.spacy")
+print("Training and validation data saved successfully!")
